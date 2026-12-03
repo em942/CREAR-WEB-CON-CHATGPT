@@ -44,6 +44,34 @@
 
 <div class="callout"><strong>Regla principal:</strong> Baética puede gestionar técnicamente el dominio, pero la titularidad debe permanecer en el cliente.</div>
 
+
+<h2>Ejercicio práctico: conectar un subdominio a Vercel</h2>
+<p>Este ejercicio reproduce el proceso que hemos realizado con <strong>playbook.tresmes.es</strong>. Conviene seguir siempre este orden para evitar confusiones.</p>
+
+<div class="steps">
+  <div class="step"><div class="num">1</div><h3>Elegir el subdominio</h3><p>Definimos un nombre claro, por ejemplo <code>playbook.tresmes.es</code>. No es necesario contratar un nuevo dominio ni un nuevo hosting.</p></div>
+  <div class="step"><div class="num">2</div><h3>Añadirlo en Vercel</h3><p>Dentro del proyecto, abrimos la gestión de dominios y elegimos la opción para conectar un dominio existente.</p></div>
+  <div class="step"><div class="num">3</div><h3>Copiar la instrucción DNS</h3><p>Vercel indica qué registro necesita. Para un subdominio suele ser un <strong>CNAME</strong>. Debemos copiar exactamente el destino que nos muestra.</p></div>
+  <div class="step"><div class="num">4</div><h3>Entrar en IONOS</h3><p>Vamos al dominio principal, abrimos la zona DNS y añadimos únicamente el registro solicitado.</p></div>
+  <div class="step"><div class="num">5</div><h3>Crear el CNAME</h3><p>Host: <code>playbook</code>. Tipo: <code>CNAME</code>. Destino: el valor exacto indicado por Vercel. TTL: valor predeterminado.</p></div>
+  <div class="step"><div class="num">6</div><h3>Guardar y verificar</h3><p>Volvemos a Vercel y comprobamos que el dominio aparece como válido o configurado.</p></div>
+  <div class="step"><div class="num">7</div><h3>Probar la URL</h3><p>Abrimos <code>https://playbook.tresmes.es</code> y verificamos que carga la web correcta con HTTPS.</p></div>
+</div>
+
+<div class="help-wrap"><details class="help-box">
+<summary><span class="help-icon">?</span><span>¿Qué fue lo más confuso en esta primera prueba?</span></summary>
+<div class="help-content">
+<ul>
+  <li><strong>No hay que comprar ni registrar el subdominio como un producto nuevo.</strong> El subdominio se crea mediante el registro DNS.</li>
+  <li><strong>Primero se añade el dominio en Vercel</strong> para que Vercel nos diga qué registro necesita.</li>
+  <li>Después se entra en <strong>IONOS → DNS</strong> y se crea exactamente ese registro.</li>
+  <li>No debemos confundir <strong>“Create a codespace”</strong>, compra de dominios o gestión de otros servicios con la conexión DNS que necesitamos.</li>
+  <li>Si Vercel muestra una opción tipo <strong>Connect an existing domain</strong>, esa es la correcta cuando el dominio ya existe en IONOS.</li>
+</ul>
+</div></details></div>
+
+<div class="callout"><strong>Regla práctica:</strong> Vercel primero, IONOS después. Vercel nos dice qué DNS necesita; IONOS solo ejecuta ese cambio.</div>
+
 <h2>Procedimiento recomendado</h2>
 <div class="steps">
   <div class="step"><div class="num">1</div><h3>Identificar el dominio</h3><p>Confirmar titular, registrador, fecha de renovación y servicios asociados.</p></div>
@@ -80,6 +108,18 @@
 <div class="row"><div><strong>TXT</strong></div><div>Se utiliza para verificaciones y configuraciones de servicios.</div></div>
 <div class="row"><div><strong>MX</strong></div><div>Gestiona el correo del dominio. No tocar sin saber exactamente por qué.</div></div>
 </div>
+
+
+<h2>No tocar al conectar un subdominio</h2>
+<ul>
+<li>Nameservers</li>
+<li>Registros MX del correo</li>
+<li>SPF</li>
+<li>DKIM</li>
+<li>DMARC</li>
+<li>Otros subdominios existentes</li>
+</ul>
+<p>Si solo queremos publicar <code>playbook.tresmes.es</code>, el cambio debe limitarse al registro correspondiente a <code>playbook</code>.</p>
 
 <h2>Regla de seguridad</h2>
 <div class="callout"><strong>Antes de modificar DNS:</strong> revisar siempre qué registros existen. Nunca borrar registros MX, SPF, DKIM o DMARC simplemente para publicar una web.</div>
