@@ -30,18 +30,18 @@
 <p class="lead">La herramienta que convierte el proyecto guardado en GitHub en una web accesible desde Internet.</p>
 
 <h2>Para qué lo usamos</h2>
-<p>Vercel construye y publica la web. Cada cambio puede generar automáticamente una nueva versión para revisar o publicar.</p>
-<div class="callout"><strong>Idea clave:</strong> Vercel = construir + comprobar + publicar.</div>
+<p>En este proyecto utilizamos <strong>Vercel Pro</strong> como alojamiento y sistema de despliegue. Está conectado al repositorio de GitHub y publica automáticamente los cambios realizados en la rama principal.</p>
+<div class="callout"><strong>Idea clave:</strong> GitHub conserva el código; Vercel Pro aloja y despliega la web.</div>
 
-<h2>Qué necesitamos saber hacer</h2>
+<h2>Qué hemos hecho ya</h2>
 <ul>
-<li>Localizar un proyecto.</li>
-<li>Comprobar qué repositorio de GitHub tiene conectado.</li>
-<li>Distinguir Preview de Production.</li>
-<li>Ver si un deployment ha funcionado o ha fallado.</li>
-<li>Abrir una URL de prueba.</li>
-<li>Consultar versiones anteriores.</li>
-<li>Configurar o comprobar un dominio.</li>
+<li>Crear y localizar el proyecto <strong>baetica-web-playbook</strong>.</li>
+<li>Conectarlo con el repositorio de GitHub.</li>
+<li>Comprobar deployments automáticos después de un commit.</li>
+<li>Distinguir la versión publicada en Production de versiones anteriores.</li>
+<li>Probar un rollback y volver a promover una versión.</li>
+<li>Conectar un dominio personalizado.</li>
+<li>Publicar finalmente en <strong>https://playbook.tresmes.es</strong>.</li>
 </ul>
 
 
@@ -129,8 +129,9 @@
 <div class="step"><div class="num">4</div><h3>Validación</h3><p>Comprobamos que la nueva versión funciona correctamente.</p></div>
 </div>
 
-<h2>Capturas del proceso</h2>
-<div class="placeholder">Aquí añadiremos capturas reales: Projects, Deployments, Preview, Production y Domains.</div>
+<h2>Resultado real de este ejercicio</h2>
+<div class="callout"><strong>Proyecto:</strong> baetica-web-playbook · <strong>Hosting:</strong> Vercel Pro · <strong>Código:</strong> GitHub · <strong>Dominio:</strong> playbook.tresmes.es.</div>
+<p>El deployment normal ya no requiere una acción manual en Vercel: cuando hacemos un commit en <code>main</code>, Vercel detecta el cambio y despliega la nueva versión. Entramos en Vercel principalmente para revisar el estado, consultar versiones, hacer rollback o gestionar dominios.</p>
 
 <h2>Qué no tocar todavía</h2>
 <p>Variables de entorno, integraciones, funciones serverless, configuraciones de seguridad y cambios avanzados de proyecto requieren más conocimiento o apoyo técnico.</p>

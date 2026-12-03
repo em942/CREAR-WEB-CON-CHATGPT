@@ -1,11 +1,26 @@
 # Baética Web Playbook
 
-Sitio estático interno para aprender a crear, publicar y mantener webs sencillas.
+Guía práctica interna de Baética para aprender a crear, publicar y mantener webs sencillas con autonomía.
 
-## Cómo abrirlo
-1. Descomprimir la carpeta.
-2. Abrir `index.html` con el navegador.
-3. Navegar por las páginas interiores.
+## Estado actual
+El propio Playbook se utiliza como proyecto de aprendizaje real.
+
+- Repositorio: `em942/CREAR-WEB-CON-CHATGPT`
+- Rama principal: `main`
+- Hosting y despliegue: Vercel Pro
+- Proyecto Vercel: `baetica-web-playbook`
+- Dominio público: `https://playbook.tresmes.es`
+- DNS del dominio: IONOS
+
+## Flujo habitual
+1. Se solicita el cambio a ChatGPT.
+2. ChatGPT lee la versión actual del repositorio.
+3. Modifica los archivos necesarios.
+4. Hace el commit en GitHub.
+5. Vercel detecta el commit y despliega automáticamente.
+6. Se revisa el resultado en la URL pública.
+
+El flujo manual con GitHub y github.dev se mantiene documentado porque ya lo hemos practicado y sirve para comprender y controlar el proceso.
 
 ## Estructura
 - index.html
@@ -16,7 +31,9 @@ Sitio estático interno para aprender a crear, publicar y mantener webs sencilla
 - checklist.html
 - seguridad.html
 - glosario.html
+- branding.html
 - assets/styles.css
 - assets/main.js
-
-La estructura está preparada para subirla posteriormente a GitHub y publicarla en Vercel.
+- branding/baetica-brand.css
+- branding/ejemplo-proyecto.html
+- branding/README.md

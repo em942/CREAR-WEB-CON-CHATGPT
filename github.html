@@ -82,7 +82,7 @@
 <p>Cuando el repositorio está conectado y ChatGPT tiene permisos de escritura, no es obligatorio editar manualmente cada archivo.</p>
 <p>El flujo puede ser:</p>
 <div class="callout"><strong>Tú describes el cambio → ChatGPT lee la versión actual → modifica los archivos → hace el commit → Vercel publica.</strong></div>
-<p>Esto es especialmente cómodo para textos, estilos, nuevas secciones y páginas. Para cambios de mayor riesgo puede ser preferible que ChatGPT cree una rama separada y prepare los cambios para revisión antes de producción.</p>
+<p>Este es ya nuestro flujo habitual para textos, estilos, nuevas secciones y páginas. Para cambios de mayor riesgo puede ser preferible trabajar en una rama separada y revisar antes de llevarlos a producción.</p>
 <p><strong>Recomendación:</strong> aprender primero el proceso manual ayuda a entender qué está ocurriendo aunque después deleguemos la ejecución.</p>
 </div></details></div>
 
@@ -92,7 +92,7 @@
 <h3>Push</h3><p>Enviar a GitHub los cambios que hemos hecho en nuestro ordenador.</p>
 <h3>Branch o rama</h3><p>Una línea de trabajo separada. Para empezar nos centraremos principalmente en <code>main</code>.</p>
 
-<h2>Flujo recomendado</h2>
+<h2>Flujo manual que ya hemos practicado</h2>
 <div class="steps">
 <div class="step"><div class="num">1</div><h3>Abrir el proyecto</h3><p>Localizamos el repositorio y comprobamos que estamos trabajando sobre el proyecto correcto.</p></div>
 <div class="step"><div class="num">2</div><h3>Hacer el cambio</h3><p>Modificamos textos, imágenes o archivos.</p></div>
@@ -101,8 +101,8 @@
 <div class="step"><div class="num">5</div><h3>Push</h3><p>Enviamos el cambio a GitHub. Si Vercel está conectado, comenzará la publicación.</p></div>
 </div>
 
-<h2>Capturas del proceso</h2>
-<div class="placeholder">Aquí añadiremos capturas reales de Baética: repositorio, historial, commit y push.</div>
+<h2>Flujo habitual de Baética</h2>
+<div class="callout"><strong>Petición de cambio → ChatGPT lee el repositorio → modifica los archivos → commit en GitHub → Vercel despliega automáticamente → revisión en la URL pública.</strong></div>
 
 <h2>Qué no tocar todavía</h2>
 <p>No borraremos repositorios, ramas, secretos, workflows ni configuraciones avanzadas sin saber exactamente por qué.</p>

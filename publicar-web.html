@@ -45,23 +45,25 @@
 </div>
 
 <h2>Ejercicios prácticos realizados</h2>
-<p>Este Playbook se ha construido utilizando el propio proceso que explica. Los ejercicios son parte esencial de la formación porque permiten entender qué ocurre detrás de cada automatización.</p>
+<p>Este Playbook se ha construido y publicado utilizando el mismo proceso que documenta. Por tanto, los pasos siguientes no son ejemplos teóricos: son operaciones que ya hemos realizado sobre este proyecto.</p>
 <div class="learning-path">
 <div class="learning-item"><div class="num">1</div><div><h3>Subida inicial</h3><p>Crear repositorio, subir archivos y realizar el primer commit.</p></div></div>
 <div class="learning-item"><div class="num">2</div><div><h3>Primera publicación</h3><p>Importar el repositorio en Vercel y obtener una URL pública.</p></div></div>
 <div class="learning-item"><div class="num">3</div><div><h3>Cambio y republicación</h3><p>Modificar un texto, hacer commit y comprobar el deployment automático.</p></div></div>
 <div class="learning-item"><div class="num">4</div><div><h3>Rollback</h3><p>Cambiar entre deployments anteriores para entender cómo se recupera una publicación.</p></div></div>
 <div class="learning-item"><div class="num">5</div><div><h3>Edición con github.dev</h3><p>Editar varios archivos desde Visual Studio Code en el navegador y sincronizar el commit.</p></div></div>
-<div class="learning-item"><div class="num">6</div><div><h3>Commit directo desde ChatGPT</h3><p>Delegar la modificación y el commit a ChatGPT, manteniendo GitHub como fuente de verdad y Vercel como sistema de publicación.</p></div></div>
+<div class="learning-item"><div class="num">6</div><div><h3>Commit directo desde ChatGPT</h3><p>Delegar la modificación y el commit a ChatGPT, manteniendo GitHub como fuente de verdad.</p></div></div>
+<div class="learning-item"><div class="num">7</div><div><h3>Deployment automático</h3><p>Comprobar que Vercel despliega automáticamente el commit realizado en <code>main</code>.</p></div></div>
+<div class="learning-item"><div class="num">8</div><div><h3>Dominio propio</h3><p>Conectar <code>playbook.tresmes.es</code> mediante DNS en IONOS y validar la publicación con HTTPS.</p></div></div>
 </div>
 
 <h2>El flujo de trabajo diario</h2>
 <div class="mode-grid">
 <div class="mode-card"><h3>Cuando quieres hacerlo tú</h3><p>github.dev → editar → commit → sync/push → Vercel.</p></div>
-<div class="mode-card recommended"><h3>Cuando quieres delegarlo</h3><p>Pides el cambio a ChatGPT → ChatGPT lee el repositorio → modifica → commit → Vercel publica.</p></div>
+<div class="mode-card recommended"><h3>Flujo habitual</h3><p>Pides el cambio a ChatGPT → ChatGPT lee el repositorio → modifica → commit → Vercel despliega automáticamente → revisamos la URL pública.</p></div>
 </div>
 
-<div class="callout"><strong>La formación manual sigue siendo importante:</strong> aunque deleguemos cambios, entender repositorios, commits, deployments y rollback nos permite revisar y controlar el proceso.</div>
+<div class="callout"><strong>Resultado actual:</strong> la web está alojada en Vercel Pro, el código vive en GitHub y el dominio <code>playbook.tresmes.es</code> se gestiona mediante DNS en IONOS. <strong>La formación manual sigue siendo importante:</strong> entender repositorios, commits, deployments, DNS y rollback nos permite controlar el proceso aunque deleguemos la ejecución.</div>
 </div></main>
 
 
