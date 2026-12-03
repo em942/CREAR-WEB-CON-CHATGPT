@@ -44,6 +44,34 @@
 <li>Configurar o comprobar un dominio.</li>
 </ul>
 
+
+<h2>Ayudas prácticas</h2>
+<div class="help-wrap"><details class="help-box">
+<summary><span class="help-icon">?</span><span>¿Cómo compruebo que Vercel ha publicado mi cambio?</span></summary>
+<div class="help-content">
+<ol>
+<li>Haz el commit en GitHub.</li>
+<li>En Vercel abre el proyecto y entra en <strong>Deployments</strong>.</li>
+<li>El deployment más reciente debe corresponder al último commit.</li>
+<li>Comprueba que su estado es <strong>Ready</strong>.</li>
+<li>Abre la URL pública y recarga para comprobar visualmente el cambio.</li>
+</ol>
+<div class="callout"><strong>Flujo:</strong> Commit en GitHub → deployment automático → Production actualizada.</div>
+</div></details></div>
+
+<div class="help-wrap"><details class="help-box">
+<summary><span class="help-icon">?</span><span>¿He publicado algo incorrecto? Volver a un deployment anterior</span></summary>
+<div class="help-content">
+<p>Vercel conserva un historial de deployments durante el periodo de retención disponible. Mientras una versión siga disponible, puedes volver a hacerla activa.</p>
+<ol>
+<li>Abre <strong>Deployments</strong>.</li>
+<li>Localiza la versión anterior correcta.</li>
+<li>Usa las opciones del deployment para volver a asignarla/promoverla a producción.</li>
+<li>Comprueba la URL pública.</li>
+</ol>
+<div class="callout"><strong>Importante:</strong> recuperar una publicación anterior en Vercel no modifica automáticamente el código actual de GitHub. GitHub y Vercel mantienen historiales relacionados, pero distintos.</div>
+</div></details></div>
+
 <h2>Preview y Production</h2>
 <h3>Preview</h3><p>Versión para revisar cambios antes de que formen parte de la web pública definitiva.</p>
 <h3>Production</h3><p>La versión que ve cualquier usuario cuando entra en el dominio oficial.</p>
