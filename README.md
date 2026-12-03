@@ -41,3 +41,9 @@ El flujo manual con GitHub y github.dev se mantiene documentado porque ya lo hem
 
 ## Alcance del curso
 Incluye definición, diseño, ChatGPT, HTML/CSS/JS básicos, GitHub, Vercel, dominio/DNS, SEO, Analytics, accesibilidad, legal, rendimiento, monitorización, formularios, archivos, diagnóstico y criterios para saber cuándo escalar.
+
+## Política de copias de seguridad
+- Los commits de GitHub sirven como historial de versiones, no como único backup.
+- Los deployments de Vercel sirven para rollback mientras estén retenidos, no como única copia de respaldo.
+- Mantener una copia independiente del repositorio al menos mensualmente y antes de cambios importantes.
+- Documentar también DNS, dominios, variables de entorno, servicios externos y configuraciones necesarias para reconstruir el proyecto.

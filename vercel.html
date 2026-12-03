@@ -129,6 +129,12 @@
 <div class="step"><div class="num">4</div><h3>Validación</h3><p>Comprobamos que la nueva versión funciona correctamente.</p></div>
 </div>
 
+<h2>Backups, retención y rollback</h2>
+<p>Vercel conserva deployments según una política de retención y permite volver a versiones anteriores mientras sigan disponibles. En Pro, la retención puede configurarse y los deployments antiguos pueden eliminarse cuando vence esa política.</p>
+<div class="callout"><strong>Importante:</strong> un deployment retenido sirve para rollback, pero no debe considerarse nuestra única copia de seguridad.</div>
+<p>Vercel también realiza backups internos de los datos de su plataforma como medida de resiliencia. Aun así, la política correcta para Baética es mantener <strong>copias independientes</strong> del repositorio y de cualquier dato o configuración externa.</p>
+<p>Si necesitamos automatizar una copia propia, Vercel dispone de <strong>Cron Jobs</strong> para ejecutar tareas programadas que pueden exportar datos o enviar archivos a un almacenamiento externo.</p>
+
 <h2>Resultado real de este ejercicio</h2>
 <div class="callout"><strong>Proyecto:</strong> baetica-web-playbook · <strong>Hosting:</strong> Vercel Pro · <strong>Código:</strong> GitHub · <strong>Dominio:</strong> playbook.tresmes.es.</div>
 <p>El deployment normal ya no requiere una acción manual en Vercel: cuando hacemos un commit en <code>main</code>, Vercel detecta el cambio y despliega la nueva versión. Entramos en Vercel principalmente para revisar el estado, consultar versiones, hacer rollback o gestionar dominios.</p>

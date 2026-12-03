@@ -30,6 +30,27 @@
 <div class="layer"><strong>Accesibilidad y responsive</strong><span>Contraste, teclado, alt, formularios y dispositivos.</span></div><div class="layer"><strong>Legal y privacidad</strong><span>Aviso legal, privacidad, cookies y consentimiento.</span></div><div class="layer"><strong>Rendimiento y calidad</strong><span>Imágenes, carga, Core Web Vitals, formularios y enlaces.</span></div><div class="layer"><strong>Monitorización</strong><span>Disponibilidad, errores y deployments.</span></div><div class="layer"><strong>Formularios y correo</strong><span>Destino, validación, anti-spam y servicios de envío.</span></div><div class="layer"><strong>Imágenes y archivos</strong><span>Formatos, peso, dimensiones, nombres y derechos.</span></div><div class="layer"><strong>Diagnóstico</strong><span>Qué comprobar cuando algo no funciona.</span></div><div class="layer"><strong>Límites del modelo</strong><span>Cuándo necesitamos otra arquitectura o un especialista.</span></div></div>
 <h2>SEO: antes y después de publicar</h2><p>El SEO afecta a estructura, contenidos, títulos, URLs, headings, imágenes y enlaces internos desde el principio. Después de publicar hay que comprobar que los buscadores pueden descubrir e indexar la web.</p><div class="checks"><div class="check">□ Title único</div><div class="check">□ Meta description</div><div class="check">□ H1 y headings</div><div class="check">□ URLs claras</div><div class="check">□ Alt en imágenes</div><div class="check">□ Sitemap</div><div class="check">□ Robots.txt</div><div class="check">□ Enlaces internos</div><div class="check">□ Search Console</div><div class="check">□ Indexación</div></div>
 <h2>Analytics: medir lo que importa</h2><p>Debemos decidir qué acción queremos medir: envío de formulario, descarga, clic en un botón, lectura de una página o cualquier conversión relevante.</p><div class="table-like"><div class="row head"><div>Necesidad</div><div>Solución posible</div></div><div class="row"><div>Analítica sencilla integrada</div><div>Vercel Analytics</div></div><div class="row"><div>Marketing y eventos</div><div>Google Analytics 4</div></div><div class="row"><div>Mayor control / alojamiento propio</div><div>Matomo</div></div></div>
+<h2>Versiones, rollback y copias de seguridad</h2>
+<p>Son tres mecanismos distintos y conviene no confundirlos:</p>
+<div class="table-like">
+<div class="row head"><div>Mecanismo</div><div>Para qué sirve</div></div>
+<div class="row"><div><strong>Commit en GitHub</strong></div><div>Guardar el historial del código y recuperar versiones anteriores.</div></div>
+<div class="row"><div><strong>Rollback en Vercel</strong></div><div>Volver rápidamente a un deployment anterior que todavía esté retenido.</div></div>
+<div class="row"><div><strong>Backup independiente</strong></div><div>Tener una copia separada y recuperable aunque falle o se borre el repositorio, la cuenta o la plataforma.</div></div>
+</div>
+<div class="callout"><strong>Regla:</strong> commit ≠ backup · rollback ≠ backup · backup = copia independiente recuperable.</div>
+
+<h3>Política sencilla recomendada</h3>
+<ul>
+<li>Commit en cada cambio significativo.</li>
+<li>Copia completa del repositorio al menos una vez al mes.</li>
+<li>Copia adicional antes de cambios importantes.</li>
+<li>Guardar también configuración externa: DNS, dominios, variables de entorno, servicios de correo, APIs y documentación.</li>
+</ul>
+
+<h3>¿Vercel hace backups automáticos?</h3>
+<p>Vercel realiza copias internas de los datos de su plataforma y conserva deployments según la política de retención configurada. Eso mejora resiliencia y permite rollback, pero <strong>no sustituye a una copia independiente gestionada por nosotros</strong>. Para automatizar copias propias podemos utilizar una tarea programada —por ejemplo un Vercel Cron Job— que exporte o copie los datos necesarios a otro almacenamiento.</p>
+
 <h2>Qué hacer cuando algo falla</h2><div class="table-like"><div class="row head"><div>Problema</div><div>Primera comprobación</div></div><div class="row"><div>El cambio no aparece</div><div>Commit en GitHub y deployment en Vercel.</div></div><div class="row"><div>La web no carga</div><div>Deployment, dominio y DNS.</div></div><div class="row"><div>El dominio falla</div><div>Registro DNS, propagación y Vercel.</div></div><div class="row"><div>El diseño se rompe</div><div>Últimos archivos modificados y rollback.</div></div><div class="row"><div>El formulario no llega</div><div>Servicio de envío, dirección, anti-spam y errores.</div></div></div>
 <h2>Cuándo este modelo deja de ser suficiente</h2><div class="grid-3"><div class="level green"><h3>VERDE · Seguimos solos</h3><p>Landings, microsites, webs corporativas sencillas, contenidos, diseño, SEO básico y publicación.</p></div><div class="level amber"><h3>ÁMBAR · Revisamos arquitectura</h3><p>Formularios complejos, APIs, contenido dinámico, integraciones o ecommerce sencillo.</p></div><div class="level red"><h3>ROJO · Especialista</h3><p>SSO/OIDC, bases de datos sensibles, pagos complejos, infraestructura corporativa, VPN o ciberseguridad avanzada.</p></div></div>
 <h2>Proyecto final</h2><div class="quote">Crear una web sencilla desde cero, publicarla con dominio propio, dejar SEO y Analytics configurados, comprobar accesibilidad y rendimiento y documentar cómo mantenerla.</div>
