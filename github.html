@@ -44,6 +44,48 @@
 <li>Volver a una versión anterior cuando sea necesario.</li>
 </ul>
 
+
+<h2>Ayudas prácticas</h2>
+
+<div class="help-wrap"><details class="help-box">
+<summary><span class="help-icon">?</span><span>Repositorio vacío: cómo subir la primera versión</span></summary>
+<div class="help-content">
+<p>Si acabas de crear el repositorio y no aparece <strong>Add file</strong>, no necesitas crear un Codespace.</p>
+<ol>
+<li>En la pantalla <strong>Quick setup</strong>, busca <strong>uploading an existing file</strong>.</li>
+<li>Sube el contenido de la carpeta del proyecto, no solo el ZIP.</li>
+<li>Comprueba que <code>index.html</code> queda en la raíz.</li>
+<li>Escribe un mensaje como <em>Primera versión Baética Web Playbook</em>.</li>
+<li>Pulsa <strong>Commit changes</strong>.</li>
+</ol>
+<div class="callout"><strong>Importante:</strong> Codespaces es un entorno de desarrollo completo. No hace falta para esta primera subida.</div>
+</div></details></div>
+
+<div class="help-wrap"><details class="help-box">
+<summary><span class="help-icon">?</span><span>Editar la web desde el navegador con github.dev</span></summary>
+<div class="help-content">
+<p>Desde la página principal del repositorio pulsa una sola vez la tecla <strong>.</strong> (punto). GitHub abrirá <strong>github.dev</strong>, una versión de Visual Studio Code que funciona en el navegador.</p>
+<ol>
+<li>Abre el archivo que quieres modificar, por ejemplo <code>index.html</code>.</li>
+<li>Edita el contenido y guarda.</li>
+<li>Abre <strong>Source Control</strong> en la barra lateral.</li>
+<li>Escribe un mensaje de commit.</li>
+<li>Pulsa <strong>Commit</strong> y después <strong>Sync Changes</strong> o <strong>Push</strong> si aparece.</li>
+<li>Vercel detectará el nuevo commit y publicará la nueva versión.</li>
+</ol>
+<p>También puedes cambiar <code>github.com</code> por <code>github.dev</code> en la dirección del navegador.</p>
+</div></details></div>
+
+<div class="help-wrap"><details class="help-box">
+<summary><span class="help-icon">?</span><span>Trabajar directamente con ChatGPT y hacer commits</span></summary>
+<div class="help-content">
+<p>Cuando el repositorio está conectado y ChatGPT tiene permisos de escritura, no es obligatorio editar manualmente cada archivo.</p>
+<p>El flujo puede ser:</p>
+<div class="callout"><strong>Tú describes el cambio → ChatGPT lee la versión actual → modifica los archivos → hace el commit → Vercel publica.</strong></div>
+<p>Esto es especialmente cómodo para textos, estilos, nuevas secciones y páginas. Para cambios de mayor riesgo puede ser preferible que ChatGPT cree una rama separada y prepare los cambios para revisión antes de producción.</p>
+<p><strong>Recomendación:</strong> aprender primero el proceso manual ayuda a entender qué está ocurriendo aunque después deleguemos la ejecución.</p>
+</div></details></div>
+
 <h2>Conceptos básicos</h2>
 <h3>Repositorio</h3><p>La carpeta maestra del proyecto dentro de GitHub.</p>
 <h3>Commit</h3><p>Una fotografía del proyecto en un momento determinado, acompañada de un mensaje que explica el cambio.</p>
