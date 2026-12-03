@@ -1,0 +1,331 @@
+
+/* =========================================================
+   BAÉTICA WEB BRAND SYSTEM
+   Base reutilizable para proyectos web de Baética
+   ========================================================= */
+
+/* ---------- 1. Design tokens ---------- */
+:root{
+  /* Colores */
+  --bae-white:#ffffff;
+  --bae-black:#161616;
+  --bae-dark:#2a2a2a;
+  --bae-gray-700:#4b4b4b;
+  --bae-gray-500:#6d6d6d;
+  --bae-gray-300:#cfcfcf;
+  --bae-gray-200:#e7e7e7;
+  --bae-gray-100:#f7f7f7;
+
+  /* Acentos */
+  --bae-accent:#df5f45;
+  --bae-accent-soft:#fbefed;
+
+  /* Estados */
+  --bae-success:#eaf4ed;
+  --bae-warning:#f7f0df;
+  --bae-danger:#f9e8e5;
+
+  /* Tipografía */
+  --bae-font:"Lato", Arial, Helvetica, sans-serif;
+
+  /* Layout */
+  --bae-max:1200px;
+  --bae-gutter:20px;
+
+  /* Bordes y radios */
+  --bae-line:1px solid var(--bae-gray-200);
+  --bae-radius-sm:12px;
+  --bae-radius-md:16px;
+  --bae-radius-lg:20px;
+  --bae-radius-pill:999px;
+
+  /* Espaciado */
+  --bae-space-1:8px;
+  --bae-space-2:12px;
+  --bae-space-3:16px;
+  --bae-space-4:24px;
+  --bae-space-5:32px;
+  --bae-space-6:48px;
+  --bae-space-7:64px;
+  --bae-space-8:88px;
+
+  /* Sombra */
+  --bae-shadow:0 10px 24px rgba(0,0,0,.05);
+}
+
+/* ---------- 2. Reset básico ---------- */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bae-white);
+  color:var(--bae-black);
+  font-family:var(--bae-font);
+  line-height:1.55;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit}
+
+/* ---------- 3. Contenedor ---------- */
+.bae-container{
+  width:min(calc(100% - (var(--bae-gutter) * 2)),var(--bae-max));
+  margin-inline:auto;
+}
+
+/* ---------- 4. Tipografía ---------- */
+.bae-h1,.bae-h2,.bae-h3{
+  margin:0;
+  line-height:1.08;
+  letter-spacing:-.035em;
+}
+.bae-h1{font-size:clamp(3rem,7vw,6.6rem)}
+.bae-h2{font-size:clamp(2rem,4vw,3.8rem)}
+.bae-h3{font-size:1.25rem}
+.bae-lead{
+  font-size:1.2rem;
+  color:var(--bae-gray-500);
+  max-width:780px;
+}
+.bae-small{font-size:.92rem;color:var(--bae-gray-500)}
+.bae-muted{color:var(--bae-gray-500)}
+
+/* ---------- 5. Marca ---------- */
+.bae-brand{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-weight:800;
+  font-size:1.18rem;
+  letter-spacing:-.02em;
+}
+.bae-mark{
+  display:inline-flex;
+  gap:3px;
+  transform:skewX(-18deg);
+}
+.bae-mark i{
+  display:block;
+  width:6px;
+  height:22px;
+  border-radius:4px;
+  background:var(--bae-accent);
+}
+
+/* ---------- 6. Botones ---------- */
+.bae-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:11px 18px;
+  border-radius:var(--bae-radius-pill);
+  border:1px solid transparent;
+  background:var(--bae-black);
+  color:var(--bae-white);
+  font-weight:700;
+  cursor:pointer;
+}
+.bae-btn:hover{opacity:.9}
+.bae-btn--ghost{
+  background:transparent;
+  color:var(--bae-black);
+  border-color:var(--bae-gray-300);
+}
+.bae-btn--light{
+  background:var(--bae-gray-100);
+  color:var(--bae-black);
+}
+
+/* ---------- 7. Header ---------- */
+.bae-header{
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:var(--bae-line);
+}
+.bae-nav{
+  min-height:72px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+.bae-menu{
+  display:flex;
+  align-items:center;
+  gap:22px;
+  color:#404040;
+  font-size:.95rem;
+}
+
+/* ---------- 8. Hero ---------- */
+.bae-hero{
+  padding:90px 0 64px;
+  border-bottom:var(--bae-line);
+}
+.bae-kicker{
+  width:42px;
+  height:3px;
+  background:var(--bae-accent);
+  margin-bottom:26px;
+}
+
+/* ---------- 9. Secciones ---------- */
+.bae-section{
+  padding:78px 0;
+  border-bottom:var(--bae-line);
+}
+.bae-section-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:30px;
+  margin-bottom:34px;
+}
+
+/* ---------- 10. Grids ---------- */
+.bae-grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.bae-grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bae-grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+
+/* ---------- 11. Cards ---------- */
+.bae-card{
+  border:var(--bae-line);
+  border-radius:var(--bae-radius-lg);
+  padding:24px;
+  background:var(--bae-white);
+}
+.bae-card p{color:var(--bae-gray-500)}
+.bae-card--link:hover{
+  transform:translateY(-2px);
+  transition:.2s;
+  box-shadow:var(--bae-shadow);
+}
+
+/* ---------- 12. Flow / pasos ---------- */
+.bae-flow{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:10px;
+}
+.bae-flow-item{
+  padding:18px;
+  border:var(--bae-line);
+  border-radius:14px;
+}
+.bae-steps{display:grid;gap:12px}
+.bae-step{
+  display:grid;
+  grid-template-columns:74px 1.1fr 1.8fr;
+  gap:18px;
+  align-items:start;
+  border:var(--bae-line);
+  border-radius:var(--bae-radius-md);
+  padding:22px;
+}
+.bae-num{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:var(--bae-accent-soft);
+  font-weight:800;
+}
+
+/* ---------- 13. Tablas ---------- */
+.bae-table{
+  border:var(--bae-line);
+  border-radius:18px;
+  overflow:hidden;
+}
+.bae-table-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  border-bottom:var(--bae-line);
+}
+.bae-table-row:last-child{border-bottom:0}
+.bae-table-row>div{padding:16px 18px}
+.bae-table-row>div+div{border-left:var(--bae-line)}
+.bae-table-head{font-weight:800}
+.bae-table-head>div:first-child{background:var(--bae-success)}
+.bae-table-head>div:last-child{background:var(--bae-accent-soft)}
+
+/* ---------- 14. Citas / destacados ---------- */
+.bae-quote{
+  background:var(--bae-accent-soft);
+  border-left:4px solid var(--bae-accent);
+  padding:34px;
+  border-radius:0 18px 18px 0;
+  font-size:1.5rem;
+  font-weight:700;
+  line-height:1.3;
+}
+.bae-callout{
+  border-left:4px solid var(--bae-accent);
+  background:var(--bae-accent-soft);
+  padding:20px 24px;
+  border-radius:0 12px 12px 0;
+}
+
+/* ---------- 15. Tags ---------- */
+.bae-tags{display:flex;flex-wrap:wrap;gap:10px}
+.bae-tag{
+  padding:8px 12px;
+  border-radius:var(--bae-radius-pill);
+  background:var(--bae-gray-100);
+  font-size:.92rem;
+}
+
+/* ---------- 16. Checklist ---------- */
+.bae-checks{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+}
+.bae-check{
+  padding:18px;
+  border:var(--bae-line);
+  border-radius:14px;
+}
+
+/* ---------- 17. Estados ---------- */
+.bae-level{
+  padding:24px;
+  border-radius:18px;
+}
+.bae-level--green{background:var(--bae-success)}
+.bae-level--amber{background:var(--bae-warning)}
+.bae-level--red{background:var(--bae-danger)}
+
+/* ---------- 18. Footer ---------- */
+.bae-footer{
+  padding:38px 0;
+  color:var(--bae-gray-500);
+  font-size:.92rem;
+}
+.bae-footer-inner{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+}
+
+/* ---------- 19. Responsive ---------- */
+@media(max-width:900px){
+  .bae-menu{display:none}
+  .bae-grid-4,.bae-grid-3,.bae-checks{grid-template-columns:1fr 1fr}
+  .bae-flow{grid-template-columns:1fr 1fr}
+  .bae-grid-2{grid-template-columns:1fr}
+  .bae-step{grid-template-columns:60px 1fr}
+  .bae-step p{grid-column:2}
+}
+@media(max-width:600px){
+  .bae-container{width:min(calc(100% - 28px),var(--bae-max))}
+  .bae-grid-4,.bae-grid-3,.bae-checks,.bae-flow{grid-template-columns:1fr}
+  .bae-footer-inner{flex-direction:column}
+  .bae-table-row{grid-template-columns:1fr}
+  .bae-table-row>div+div{border-left:0;border-top:var(--bae-line)}
+}

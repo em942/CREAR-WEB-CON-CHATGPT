@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Branding web Baética · Baética Web Playbook</title>
+<meta name="description" content="Guía práctica interna de Baética para crear, publicar y mantener webs sencillas.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark"><i></i><i></i><i></i></span><span>Baética</span></a>
+    <nav class="menu">
+      <a href="publicar-web.html">Proceso</a>
+      <a href="github.html">GitHub</a>
+      <a href="vercel.html">Vercel</a>
+      <a href="ionos.html">IONOS</a>
+      <a href="checklist.html">Checklist</a>
+      <a class="btn" href="seguridad.html">Autonomía</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="section"><div class="container article">
+<div class="breadcrumbs"><a href="index.html">Inicio</a> / Branding web Baética</div>
+<div class="kicker"></div><h1 style="font-size:clamp(2.8rem,6vw,5rem)">Branding web Baética</h1>
+<p class="lead">Un sistema visual reutilizable para que los futuros proyectos web mantengan una base coherente sin tener que rediseñar desde cero.</p>
+
+<h2>Qué contiene</h2>
+<ul>
+<li>Paleta base de blanco, negro y grises.</li>
+<li>Color de acento Baética.</li>
+<li>Tipografía Lato.</li>
+<li>Escala de tamaños, espacios, bordes y radios.</li>
+<li>Contenedores y grids responsive.</li>
+<li>Header, hero, cards, botones, tablas y destacados.</li>
+<li>Checklists, tags y estados verde / ámbar / rojo.</li>
+<li>Footer y reglas responsive.</li>
+</ul>
+
+<h2>Cómo reutilizarlo</h2>
+<p>El archivo <code>branding/baetica-brand.css</code> funciona como capa base. Cada nuevo proyecto debe añadir un segundo archivo <code>project.css</code> con sus particularidades.</p>
+
+<div class="callout"><strong>Regla principal:</strong> no modificar la base para resolver una excepción concreta de un cliente. Las particularidades van en el CSS del proyecto.</div>
+
+<h2>Convención de clases</h2>
+<p>Todas las clases reutilizables empiezan por <code>bae-</code>, por ejemplo <code>bae-card</code>, <code>bae-btn</code>, <code>bae-grid-3</code> o <code>bae-quote</code>.</p>
+
+<h2>Archivos incluidos</h2>
+<ul>
+<li><code>branding/baetica-brand.css</code> — sistema de estilos.</li>
+<li><code>branding/ejemplo-proyecto.html</code> — ejemplo mínimo de uso.</li>
+<li><code>branding/README.md</code> — instrucciones para futuros proyectos.</li>
+</ul>
+</div></main>
+
+
+<footer><div class="container footer"><div>Baética · Diseño, comunicación y sistemas</div><div>info@baetica.com · <span id="year"></span></div></div></footer>
+<script src="assets/main.js"></script>
+
+</body></html>

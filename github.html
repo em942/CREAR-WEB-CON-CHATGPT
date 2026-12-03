@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub · Baética Web Playbook</title>
+<meta name="description" content="Guía práctica interna de Baética para crear, publicar y mantener webs sencillas.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark"><i></i><i></i><i></i></span><span>Baética</span></a>
+    <nav class="menu">
+      <a href="publicar-web.html">Proceso</a>
+      <a href="github.html">GitHub</a>
+      <a href="vercel.html">Vercel</a>
+      <a href="ionos.html">IONOS</a>
+      <a href="checklist.html">Checklist</a>
+      <a class="btn" href="seguridad.html">Autonomía</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="section"><div class="container article">
+<div class="breadcrumbs"><a href="index.html">Inicio</a> / GitHub</div>
+<div class="kicker"></div><h1 style="font-size:clamp(2.8rem,6vw,5rem)">GitHub</h1>
+<p class="lead">Dónde vive el proyecto, cómo se controla el historial y qué necesitamos saber para trabajar con autonomía.</p>
+
+<h2>Para qué lo usamos</h2>
+<p>GitHub guarda los archivos de cada web y el historial de cambios. Nos permite saber qué se modificó, cuándo y por quién, y volver a una versión anterior si fuera necesario.</p>
+<div class="callout"><strong>Idea clave:</strong> GitHub = archivos + historial + control de versiones.</div>
+
+<h2>Qué necesitamos saber hacer</h2>
+<ul>
+<li>Entrar en la cuenta y localizar un repositorio.</li>
+<li>Reconocer la rama principal, normalmente <code>main</code>.</li>
+<li>Ver y descargar los archivos del proyecto.</li>
+<li>Entender qué es un commit.</li>
+<li>Consultar el historial.</li>
+<li>Subir cambios y comprobar que quedan registrados.</li>
+<li>Volver a una versión anterior cuando sea necesario.</li>
+</ul>
+
+<h2>Conceptos básicos</h2>
+<h3>Repositorio</h3><p>La carpeta maestra del proyecto dentro de GitHub.</p>
+<h3>Commit</h3><p>Una fotografía del proyecto en un momento determinado, acompañada de un mensaje que explica el cambio.</p>
+<h3>Push</h3><p>Enviar a GitHub los cambios que hemos hecho en nuestro ordenador.</p>
+<h3>Branch o rama</h3><p>Una línea de trabajo separada. Para empezar nos centraremos principalmente en <code>main</code>.</p>
+
+<h2>Flujo recomendado</h2>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Abrir el proyecto</h3><p>Localizamos el repositorio y comprobamos que estamos trabajando sobre el proyecto correcto.</p></div>
+<div class="step"><div class="num">2</div><h3>Hacer el cambio</h3><p>Modificamos textos, imágenes o archivos.</p></div>
+<div class="step"><div class="num">3</div><h3>Revisar</h3><p>Comprobamos qué archivos se han cambiado antes de guardarlos.</p></div>
+<div class="step"><div class="num">4</div><h3>Commit</h3><p>Registramos el cambio con un mensaje claro.</p></div>
+<div class="step"><div class="num">5</div><h3>Push</h3><p>Enviamos el cambio a GitHub. Si Vercel está conectado, comenzará la publicación.</p></div>
+</div>
+
+<h2>Capturas del proceso</h2>
+<div class="placeholder">Aquí añadiremos capturas reales de Baética: repositorio, historial, commit y push.</div>
+
+<h2>Qué no tocar todavía</h2>
+<p>No borraremos repositorios, ramas, secretos, workflows ni configuraciones avanzadas sin saber exactamente por qué.</p>
+</div></main>
+
+
+<footer><div class="container footer"><div>Baética · Diseño, comunicación y sistemas</div><div>info@baetica.com · <span id="year"></span></div></div></footer>
+<script src="assets/main.js"></script>
+
+</body></html>

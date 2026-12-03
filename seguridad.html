@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autonomía · Baética Web Playbook</title>
+<meta name="description" content="Guía práctica interna de Baética para crear, publicar y mantener webs sencillas.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark"><i></i><i></i><i></i></span><span>Baética</span></a>
+    <nav class="menu">
+      <a href="publicar-web.html">Proceso</a>
+      <a href="github.html">GitHub</a>
+      <a href="vercel.html">Vercel</a>
+      <a href="ionos.html">IONOS</a>
+      <a href="checklist.html">Checklist</a>
+      <a class="btn" href="seguridad.html">Autonomía</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="section"><div class="container article">
+<div class="breadcrumbs"><a href="index.html">Inicio</a> / Autonomía</div>
+<div class="kicker"></div><h1 style="font-size:clamp(2.8rem,6vw,5rem)">Qué puedo tocar y qué no</h1>
+<p class="lead">Un sistema simple para trabajar con autonomía sin asumir riesgos innecesarios.</p>
+
+<div class="grid-3" style="margin-top:40px">
+<div class="level green"><h3>VERDE · Adelante</h3><p>Cambiar textos, imágenes, revisar Preview, consultar historial, hacer commits claros y publicar cambios ya revisados.</p></div>
+<div class="level amber"><h3>ÁMBAR · Seguir guía</h3><p>Crear repositorio, conectar Vercel, añadir dominio, crear registros A o CNAME y hacer rollback.</p></div>
+<div class="level red"><h3>ROJO · Consultar</h3><p>Nameservers, MX, secretos, variables sensibles, APIs, SSO, bases de datos, VPN, servidores e infraestructura del cliente.</p></div>
+</div>
+
+<h2>Regla práctica</h2>
+<div class="callout">Si una acción puede afectar a otros servicios del cliente —correo, autenticación, datos, infraestructura o seguridad— no se hace sin revisar primero su impacto.</div>
+
+<h2>Palabras que deben activar la consulta técnica</h2>
+<div class="tags"><span class="tag">API</span><span class="tag">SSO</span><span class="tag">OIDC</span><span class="tag">VPN</span><span class="tag">base de datos</span><span class="tag">servidor</span><span class="tag">Active Directory</span><span class="tag">integración corporativa</span><span class="tag">infraestructura del cliente</span></div>
+</div></main>
+
+
+<footer><div class="container footer"><div>Baética · Diseño, comunicación y sistemas</div><div>info@baetica.com · <span id="year"></span></div></div></footer>
+<script src="assets/main.js"></script>
+
+</body></html>

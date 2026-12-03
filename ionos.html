@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IONOS · Baética Web Playbook</title>
+<meta name="description" content="Guía práctica interna de Baética para crear, publicar y mantener webs sencillas.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark"><i></i><i></i><i></i></span><span>Baética</span></a>
+    <nav class="menu">
+      <a href="publicar-web.html">Proceso</a>
+      <a href="github.html">GitHub</a>
+      <a href="vercel.html">Vercel</a>
+      <a href="ionos.html">IONOS</a>
+      <a href="checklist.html">Checklist</a>
+      <a class="btn" href="seguridad.html">Autonomía</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="section"><div class="container article">
+<div class="breadcrumbs"><a href="index.html">Inicio</a> / IONOS</div>
+<div class="kicker"></div><h1 style="font-size:clamp(2.8rem,6vw,5rem)">IONOS y DNS</h1>
+<p class="lead">Dónde gestionamos el dominio y cómo hacemos que una dirección como cliente.com lleve a la web publicada.</p>
+
+<h2>Para qué lo usamos</h2>
+<p>IONOS puede gestionar el registro del dominio y sus DNS. Los DNS indican a Internet dónde está cada servicio asociado al dominio.</p>
+<div class="callout"><strong>Idea clave:</strong> IONOS = dominio + DNS + servicios asociados.</div>
+
+<h2>Registros que necesitamos reconocer</h2>
+<div class="table-like">
+<div class="row head"><div>Registro</div><div>Para qué sirve</div></div>
+<div class="row"><div><strong>A</strong></div><div>Hace que un dominio apunte a una dirección IP.</div></div>
+<div class="row"><div><strong>CNAME</strong></div><div>Hace que un subdominio apunte a otro nombre.</div></div>
+<div class="row"><div><strong>TXT</strong></div><div>Se utiliza para verificaciones y configuraciones de servicios.</div></div>
+<div class="row"><div><strong>MX</strong></div><div>Gestiona el correo del dominio. No tocar sin saber exactamente por qué.</div></div>
+</div>
+
+<h2>Regla de seguridad</h2>
+<div class="callout"><strong>Antes de modificar DNS:</strong> revisar siempre qué registros existen. Nunca borrar registros MX, SPF, DKIM o DMARC simplemente para publicar una web.</div>
+
+<h2>Flujo para conectar un dominio</h2>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Preparar Vercel</h3><p>Añadimos el dominio al proyecto y vemos qué registro DNS nos solicita.</p></div>
+<div class="step"><div class="num">2</div><h3>Entrar en IONOS</h3><p>Localizamos el dominio correcto y abrimos su configuración DNS.</p></div>
+<div class="step"><div class="num">3</div><h3>Añadir el registro</h3><p>Creamos exactamente el registro solicitado, sin modificar otros servicios.</p></div>
+<div class="step"><div class="num">4</div><h3>Esperar propagación</h3><p>Los cambios DNS pueden tardar un tiempo en verse en todo Internet.</p></div>
+<div class="step"><div class="num">5</div><h3>Validar</h3><p>Comprobamos web, HTTPS y correo.</p></div>
+</div>
+
+<h2>Capturas del proceso</h2>
+<div class="placeholder">Aquí añadiremos capturas reales: dominio, zona DNS, alta de registro y comprobación.</div>
+</div></main>
+
+
+<footer><div class="container footer"><div>Baética · Diseño, comunicación y sistemas</div><div>info@baetica.com · <span id="year"></span></div></div></footer>
+<script src="assets/main.js"></script>
+
+</body></html>
