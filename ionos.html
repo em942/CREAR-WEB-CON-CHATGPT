@@ -29,6 +29,45 @@
 <div class="kicker"></div><h1 style="font-size:clamp(2.8rem,6vw,5rem)">IONOS y DNS</h1>
 <p class="lead">Dónde gestionamos el dominio y cómo hacemos que una dirección como cliente.com lleve a la web publicada.</p>
 
+
+<h2>Política de gestión de dominios en Baética</h2>
+<p>Como criterio general, <strong>el dominio debe ser propiedad del cliente</strong>, aunque Baética pueda gestionarlo técnicamente y configurar los DNS necesarios para publicar la web.</p>
+
+<div class="table-like">
+  <div class="row head"><div>Elemento</div><div>Responsabilidad recomendada</div></div>
+  <div class="row"><div><strong>Titular del dominio</strong></div><div>Cliente</div></div>
+  <div class="row"><div><strong>Registrador</strong></div><div>IONOS u otro proveedor elegido por el cliente</div></div>
+  <div class="row"><div><strong>Gestión DNS</strong></div><div>Baética, con acceso autorizado</div></div>
+  <div class="row"><div><strong>Hosting web</strong></div><div>Vercel u otra infraestructura según el proyecto</div></div>
+  <div class="row"><div><strong>Correo</strong></div><div>Proveedor independiente: IONOS, Microsoft 365 u otro</div></div>
+</div>
+
+<div class="callout"><strong>Regla principal:</strong> Baética puede gestionar técnicamente el dominio, pero la titularidad debe permanecer en el cliente.</div>
+
+<h2>Procedimiento recomendado</h2>
+<div class="steps">
+  <div class="step"><div class="num">1</div><h3>Identificar el dominio</h3><p>Confirmar titular, registrador, fecha de renovación y servicios asociados.</p></div>
+  <div class="step"><div class="num">2</div><h3>Revisar DNS existentes</h3><p>Antes de cambiar nada, revisar A, CNAME, TXT, MX, SPF, DKIM, DMARC y subdominios.</p></div>
+  <div class="step"><div class="num">3</div><h3>Preparar Vercel</h3><p>Añadir el dominio al proyecto y anotar exactamente qué registros solicita.</p></div>
+  <div class="step"><div class="num">4</div><h3>Modificar solo lo necesario</h3><p>Crear o cambiar únicamente los registros destinados a la web.</p></div>
+  <div class="step"><div class="num">5</div><h3>Validar</h3><p>Comprobar web, HTTPS, dominio con y sin www y funcionamiento del correo.</p></div>
+  <div class="step"><div class="num">6</div><h3>Documentar</h3><p>Guardar la configuración final y los datos básicos del dominio en la ficha del proyecto.</p></div>
+</div>
+
+<h2>Ficha mínima del dominio</h2>
+<div class="table-like">
+  <div class="row head"><div>Dato</div><div>Qué registrar</div></div>
+  <div class="row"><div>Dominio</div><div>cliente.es</div></div>
+  <div class="row"><div>Titular</div><div>Nombre o razón social del cliente</div></div>
+  <div class="row"><div>Registrador</div><div>IONOS / otro</div></div>
+  <div class="row"><div>Renovación</div><div>Fecha o modalidad de renovación</div></div>
+  <div class="row"><div>DNS</div><div>Proveedor que gestiona la zona DNS</div></div>
+  <div class="row"><div>Correo</div><div>Proveedor y registros MX asociados</div></div>
+  <div class="row"><div>Proyecto Vercel</div><div>Nombre del proyecto conectado</div></div>
+  <div class="row"><div>Subdominios</div><div>www, intranet, mail, app, etc.</div></div>
+  <div class="row"><div>Responsable</div><div>Persona autorizada del cliente / Baética</div></div>
+</div>
+
 <h2>Para qué lo usamos</h2>
 <p>IONOS puede gestionar el registro del dominio y sus DNS. Los DNS indican a Internet dónde está cada servicio asociado al dominio.</p>
 <div class="callout"><strong>Idea clave:</strong> IONOS = dominio + DNS + servicios asociados.</div>
