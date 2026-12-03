@@ -92,6 +92,31 @@
 <p>Solo necesitaremos otro hosting cuando el proyecto requiera tecnologías o condiciones que Vercel no cubra de la forma que necesitamos, por ejemplo ciertos WordPress tradicionales, servidores propios o requisitos corporativos específicos.</p>
 </div></details></div>
 
+
+<h2>¿Cuándo usar Vercel y cuándo otro hosting?</h2>
+<p>Para Baética, Vercel Pro puede ser la opción por defecto para webs sencillas y proyectos front-end. La decisión cambia cuando aparecen requisitos de infraestructura, software o seguridad que encajan mejor en otro entorno.</p>
+
+<div class="table-like">
+  <div class="row head"><div>Vercel encaja bien</div><div>Valorar otro hosting / arquitectura</div></div>
+  <div class="row"><div>Landing pages y microsites</div><div>WordPress tradicional con PHP y base de datos propia</div></div>
+  <div class="row"><div>Web corporativa estática</div><div>Servidor dedicado o software que exige control del sistema operativo</div></div>
+  <div class="row"><div>Next.js y front-end moderno</div><div>Aplicaciones heredadas que dependen de Apache/PHP/MySQL o configuraciones específicas</div></div>
+  <div class="row"><div>Formularios, APIs y funciones ligeras</div><div>Procesos backend muy específicos, persistentes o con dependencias no compatibles</div></div>
+  <div class="row"><div>Proyectos con despliegue continuo desde GitHub</div><div>Clientes que obligan a alojar en infraestructura propia, nube corporativa o proveedor homologado</div></div>
+  <div class="row"><div>Proyectos con dominio propio y CDN global</div><div>Entornos con requisitos especiales de red, IP fija, VPN, acceso privado o compliance</div></div>
+</div>
+
+<h3>Criterio práctico de Baética</h3>
+<div class="callout"><strong>Usar Vercel por defecto</strong> si la web puede vivir como proyecto estático o front-end moderno conectado a GitHub y no existen exigencias corporativas especiales. <strong>Revisar la arquitectura</strong> cuando aparezcan WordPress tradicional, servidores propios, VPN, IP fija, bases de datos internas, SSO complejo o requisitos de seguridad/compliance del cliente.</div>
+
+<div class="help-wrap"><details class="help-box">
+<summary><span class="help-icon">?</span><span>¿Qué aporta Vercel Pro en este modelo?</span></summary>
+<div class="help-content">
+<p>Vercel Pro nos permite trabajar con un entorno comercial preparado para proyectos de cliente, con despliegues desde Git, dominios personalizados, funciones, observabilidad y capacidad de escalar según uso.</p>
+<p>Para una web estática o corporativa sencilla, además, el hosting queda integrado en el mismo flujo de publicación: no hace falta contratar un servidor web tradicional separado.</p>
+<p>Si un proyecto empieza a incorporar backend, APIs o procesamiento dinámico, Vercel también puede seguir siendo válido, pero entonces conviene revisar costes, límites y arquitectura antes de cerrar la propuesta.</p>
+</div></details></div>
+
 <h2>Preview y Production</h2>
 <h3>Preview</h3><p>Versión para revisar cambios antes de que formen parte de la web pública definitiva.</p>
 <h3>Production</h3><p>La versión que ve cualquier usuario cuando entra en el dominio oficial.</p>
