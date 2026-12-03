@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trabajar con ChatGPT · Baética Web Playbook</title>
+<meta name="description" content="Consejos y dinámicas de trabajo eficientes con ChatGPT para crear, modificar, publicar y mantener webs.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark"><i></i><i></i><i></i></span><span>Baética</span></a>
+    <nav class="menu">
+      <a href="publicar-web.html">Proceso</a>
+      <a href="chatgpt.html">ChatGPT</a>
+      <a href="github.html">GitHub</a>
+      <a href="vercel.html">Vercel</a>
+      <a href="ionos.html">IONOS</a>
+      <a href="checklist.html">Checklist</a>
+      <a class="btn" href="seguridad.html">Autonomía</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section"><div class="container article">
+<div class="breadcrumbs"><a href="index.html">Inicio</a> / ChatGPT</div>
+<div class="kicker"></div>
+<h1 style="font-size:clamp(2.8rem,6vw,5rem)">Trabajar con ChatGPT</h1>
+<p class="lead">Cómo utilizar ChatGPT como asistente operativo para diseñar, modificar, publicar y mantener webs de forma eficiente, sin perder control sobre el proyecto.</p>
+
+<h2>El papel de ChatGPT en nuestro flujo</h2>
+<p>ChatGPT no sustituye a GitHub ni a Vercel. Actúa como capa de trabajo entre la petición y la ejecución: interpreta el cambio, revisa el repositorio, modifica archivos, puede hacer commits y ayuda a verificar el resultado.</p>
+<div class="callout"><strong>Flujo habitual:</strong> petición clara → revisión del repositorio → cambio → commit → deployment automático en Vercel → revisión final.</div>
+
+<h2>1. Pedir cambios con contexto suficiente</h2>
+<p>Cuanto más concreta sea la petición, menos iteraciones necesitaremos. No hace falta escribir un briefing largo, pero sí dejar claros objetivo, alcance y restricciones.</p>
+<div class="table-like">
+  <div class="row head"><div>Mejor petición</div><div>Evitar</div></div>
+  <div class="row"><div>“Añade una sección después de Vercel con 4 consejos prácticos y mantén el estilo actual.”</div><div>“Pon algo sobre ChatGPT.”</div></div>
+  <div class="row"><div>“No cambies el resto de la página.”</div><div>Dar por supuesto qué partes deben conservarse.</div></div>
+  <div class="row"><div>“Haz el commit directamente en main.”</div><div>No indicar si queremos solo propuesta o ejecución.</div></div>
+</div>
+
+<h2>2. Separar contenido, diseño y publicación</h2>
+<p>Para trabajar más rápido conviene distinguir tres tipos de petición:</p>
+<div class="grid-3">
+  <div class="card"><h3>Contenido</h3><p>Textos, estructura, orden, mensajes, títulos y explicaciones.</p></div>
+  <div class="card"><h3>Diseño</h3><p>Jerarquía visual, estilos, responsive, componentes y coherencia de marca.</p></div>
+  <div class="card"><h3>Publicación</h3><p>Commit, deployment, dominio, DNS, revisión de producción y rollback.</p></div>
+</div>
+
+<h2>3. Trabajar por iteraciones cortas</h2>
+<p>Para cambios importantes es más eficiente dividir el trabajo en pasos pequeños y verificables que pedir una transformación completa de una sola vez.</p>
+<div class="steps">
+  <div class="step"><div class="num">1</div><h3>Primero estructura</h3><p>Definir qué hay que añadir, quitar o reorganizar.</p></div>
+  <div class="step"><div class="num">2</div><h3>Después contenido</h3><p>Ajustar textos, nivel de detalle y terminología.</p></div>
+  <div class="step"><div class="num">3</div><h3>Luego presentación</h3><p>Aplicar estilos y comprobar coherencia visual.</p></div>
+  <div class="step"><div class="num">4</div><h3>Finalmente publicar</h3><p>Commit, deployment y revisión en la URL real.</p></div>
+</div>
+
+<h2>4. Pedir que revise antes de modificar</h2>
+<p>En tareas que afectan a varias páginas o a una estructura existente, es útil pedir primero una revisión del estado actual. Así evitamos duplicidades, contradicciones o cambios sobre versiones antiguas.</p>
+<div class="callout"><strong>Fórmula útil:</strong> “Revisa primero el contenido actual y después modifica solo lo necesario para que quede coherente con lo ya realizado.”</div>
+
+<h2>5. Indicar el nivel de autonomía</h2>
+<p>No todas las tareas deben ejecutarse igual. Podemos decidir de antemano cuánto queremos delegar.</p>
+<div class="table-like">
+  <div class="row head"><div>Nivel</div><div>Cómo trabajar</div></div>
+  <div class="row"><div><strong>Propuesta</strong></div><div>ChatGPT prepara texto o solución, pero no modifica archivos.</div></div>
+  <div class="row"><div><strong>Edición</strong></div><div>ChatGPT modifica archivos, pero esperamos revisión antes del commit.</div></div>
+  <div class="row"><div><strong>Ejecución</strong></div><div>ChatGPT modifica, hace commit y deja que Vercel despliegue automáticamente.</div></div>
+  <div class="row"><div><strong>Control reforzado</strong></div><div>Para cambios delicados: rama separada, revisión y posterior promoción a producción.</div></div>
+</div>
+
+<h2>6. Reutilizar instrucciones que ya funcionan</h2>
+<p>Cuando un tipo de trabajo se repite, no conviene empezar de cero. Podemos convertir decisiones anteriores en reglas estables: estilo Baética, estructura del proyecto, forma de hacer commits, criterios de seguridad o forma de documentar cambios.</p>
+<div class="callout"><strong>Objetivo:</strong> que cada nuevo proyecto empiece desde un sistema ya aprendido, no desde una conversación en blanco.</div>
+
+<h2>7. Utilizar ChatGPT también para revisar</h2>
+<p>ChatGPT no solo sirve para crear. Es especialmente útil para detectar incoherencias entre páginas, textos duplicados, instrucciones contradictorias, enlaces rotos en el código o documentación que ya no refleja el estado real.</p>
+<ul>
+<li>“Revisa todo el Playbook y detecta contenidos que ya no correspondan con lo realizado.”</li>
+<li>“Comprueba que la explicación de GitHub, Vercel e IONOS es coherente en todas las páginas.”</li>
+<li>“Detecta textos repetidos o procesos explicados dos veces.”</li>
+</ul>
+
+<h2>8. Diferenciar cambios normales de cambios sensibles</h2>
+<div class="grid-3">
+  <div class="level green"><h3>VERDE · Delegar</h3><p>Textos, estilos, estructura de páginas, enlaces, contenidos y documentación.</p></div>
+  <div class="level amber"><h3>ÁMBAR · Revisar</h3><p>Dominios, DNS, producción, ramas, rollback, configuración de proyecto.</p></div>
+  <div class="level red"><h3>ROJO · Control técnico</h3><p>Credenciales, correo, SSO, APIs, bases de datos, seguridad e infraestructura corporativa.</p></div>
+</div>
+
+<h2>9. Cómo pedir un cambio de forma eficiente</h2>
+<div class="prompt-box">
+<p><strong>Plantilla breve:</strong></p>
+<p><strong>Objetivo:</strong> qué queremos conseguir.<br>
+<strong>Dónde:</strong> página o sección afectada.<br>
+<strong>Cambio:</strong> qué añadir, eliminar o modificar.<br>
+<strong>Restricciones:</strong> qué debe mantenerse.<br>
+<strong>Ejecución:</strong> propuesta / modificar / commit directo.</p>
+</div>
+
+<h3>Ejemplo</h3>
+<div class="callout">“En la página de Vercel añade una sección sobre deployment automático. Mantén el resto de contenidos. Revisa antes si ya hay información similar para no duplicarla. Haz el cambio y el commit directamente en main.”</div>
+
+<h2>10. Dinámica recomendada para Baética</h2>
+<div class="learning-path">
+  <div class="learning-item"><div class="num">1</div><div><h3>Pedir</h3><p>Describir el objetivo y el cambio deseado.</p></div></div>
+  <div class="learning-item"><div class="num">2</div><div><h3>Revisar contexto</h3><p>ChatGPT consulta la versión actual y las reglas del proyecto.</p></div></div>
+  <div class="learning-item"><div class="num">3</div><div><h3>Ejecutar</h3><p>Se modifican únicamente los archivos necesarios.</p></div></div>
+  <div class="learning-item"><div class="num">4</div><div><h3>Registrar</h3><p>Se hace un commit claro que describe el cambio.</p></div></div>
+  <div class="learning-item"><div class="num">5</div><div><h3>Desplegar</h3><p>Vercel publica automáticamente la nueva versión.</p></div></div>
+  <div class="learning-item"><div class="num">6</div><div><h3>Comprobar</h3><p>Revisamos la URL real y corregimos solo si es necesario.</p></div></div>
+</div>
+
+<h2>Consejo principal</h2>
+<div class="quote">“No usar ChatGPT solo para generar código: utilizarlo para mantener contexto, revisar, decidir, documentar y ejecutar de forma controlada.”</div>
+
+</div></main>
+
+<footer><div class="container footer"><div>Baética · Diseño, comunicación y sistemas</div><div>info@baetica.com · <span id="year"></span></div></div></footer>
+<script src="assets/main.js"></script>
+</body></html>
