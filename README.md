@@ -24,6 +24,7 @@ El flujo manual con GitHub y github.dev se mantiene documentado porque ya lo hem
 
 ## Estructura
 - index.html
+- curso.html
 - github.html
 - vercel.html
 - ionos.html
@@ -37,3 +38,6 @@ El flujo manual con GitHub y github.dev se mantiene documentado porque ya lo hem
 - branding/baetica-brand.css
 - branding/ejemplo-proyecto.html
 - branding/README.md
+
+## Alcance del curso
+Incluye definición, diseño, ChatGPT, HTML/CSS/JS básicos, GitHub, Vercel, dominio/DNS, SEO, Analytics, accesibilidad, legal, rendimiento, monitorización, formularios, archivos, diagnóstico y criterios para saber cuándo escalar.
